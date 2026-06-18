@@ -1,0 +1,40 @@
+ 
+    body {
+      background: linear-gradient(135deg, #c1b797 0%, #cab9b4 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card {
+      background-color: #fff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      text-align: center;
+      max-width: 400px;
+    }
+
+    .card h1 {
+      color: #f76c6c;
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #444;
+      font-size: 1.2em;
+      margin: 20px 0;
+    }
+
+    .card .footer {
+      font-size: 0.9em;
+      color: #888;
+    }
+  .btn{
+    background-color: rgb(192, 117, 117);
+    
+  }
